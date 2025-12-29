@@ -1,0 +1,6 @@
+@AuthEmailDemo_HostAddress = http://localhost:5296
+
+GET {{AuthEmailDemo_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
